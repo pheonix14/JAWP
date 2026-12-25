@@ -1,0 +1,18 @@
+newmtl DreamStone
+Kd 0.28 0.3 0.33
+
+newmtl DreamWood
+Kd 0.48 0.3 0.16
+
+newmtl DreamSteel
+Kd 0.12 0.14 0.18
+
+newmtl DreamGlass
+Kd 0.55 0.78 0.9
+
+newmtl DreamEmber
+Kd 1.0 0.42 0.08
+
+newmtl DreamFabric
+Kd 0.2 0.25 0.32
+

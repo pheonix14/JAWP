@@ -1,0 +1,15 @@
+newmtl Stone
+Kd 0.140 0.150 0.180
+
+newmtl Timber
+Kd 0.240 0.160 0.110
+
+newmtl TimberDark
+Kd 0.120 0.080 0.060
+
+newmtl TurfRoof
+Kd 0.200 0.280 0.120
+
+newmtl Window
+Kd 0.980 0.780 0.380
+

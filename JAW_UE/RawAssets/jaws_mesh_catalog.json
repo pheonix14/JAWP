@@ -1,0 +1,1223 @@
+{
+  "DeLorean": [
+    {
+      "path": "/Game/JAWS/DeLorean/1985_delorean_dmc-12_time_machine_bttf/StaticMeshes/Object_101.Object_101",
+      "name": "Object_101",
+      "cls": "StaticMesh",
+      "origin": [
+        0.0,
+        1.1,
+        82.0
+      ],
+      "ext": [
+        107.1,
+        278.3,
+        37.0
+      ]
+    },
+    {
+      "path": "/Game/JAWS/DeLorean/1985_delorean_dmc-12_time_machine_bttf/StaticMeshes/Object_103.Object_103",
+      "name": "Object_103",
+      "cls": "StaticMesh",
+      "origin": [
+        0.0,
+        -1.5,
+        93.7
+      ],
+      "ext": [
+        119.0,
+        252.1,
+        56.5
+      ]
+    },
+    {
+      "path": "/Game/JAWS/DeLorean/1985_delorean_dmc-12_time_machine_bttf/StaticMeshes/Object_106.Object_106",
+      "name": "Object_106",
+      "cls": "StaticMesh",
+      "origin": [
+        92.0,
+        -80.5,
+        74.3
+      ],
+      "ext": [
+        7.4,
+        23.5,
+        40.5
+      ]
+    },
+    {
+      "path": "/Game/JAWS/DeLorean/1985_delorean_dmc-12_time_machine_bttf/StaticMeshes/Object_109.Object_109",
+      "name": "Object_109",
+      "cls": "StaticMesh",
+      "origin": [
+        0.0,
+        -271.1,
+        97.9
+      ],
+      "ext": [
+        20.2,
+        2.4,
+        9.8
+      ]
+    },
+    {
+      "path": "/Game/JAWS/DeLorean/1985_delorean_dmc-12_time_machine_bttf/StaticMeshes/Object_112.Object_112",
+      "name": "Object_112",
+      "cls": "StaticMesh",
+      "origin": [
+        4.5,
+        -5.6,
+        86.7
+      ],
+      "ext": [
+        107.6,
+        103.8,
+        54.3
+      ]
+    },
+    {
+      "path": "/Game/JAWS/DeLorean/1985_delorean_dmc-12_time_machine_bttf/StaticMeshes/Object_115.Object_115",
+      "name": "Object_115",
+      "cls": "StaticMesh",
+      "origin": [
+        0.0,
+        6.4,
+        121.4
+      ],
+      "ext": [
+        107.9,
+        89.7,
+        20.3
+      ]
+    },
+    {
+      "path": "/Game/JAWS/DeLorean/1985_delorean_dmc-12_time_machine_bttf/StaticMeshes/Object_118.Object_118",
+      "name": "Object_118",
+      "cls": "StaticMesh",
+      "origin": [
+        0.0,
+        6.5,
+        121.8
+      ],
+      "ext": [
+        108.5,
+        89.9,
+        20.4
+      ]
+    },
+    {
+      "path": "/Game/JAWS/DeLorean/1985_delorean_dmc-12_time_machine_bttf/StaticMeshes/Object_120.Object_120",
+      "name": "Object_120",
+      "cls": "StaticMesh",
+      "origin": [
+        0.0,
+        -1.2,
+        80.7
+      ],
+      "ext": [
+        111.2,
+        271.3,
+        39.3
+      ]
+    },
+    {
+      "path": "/Game/JAWS/DeLorean/1985_delorean_dmc-12_time_machine_bttf/StaticMeshes/Object_122.Object_122",
+      "name": "Object_122",
+      "cls": "StaticMesh",
+      "origin": [
+        0.0,
+        -268.7,
+        97.9
+      ],
+      "ext": [
+        77.4,
+        3.5,
+        9.3
+      ]
+    },
+    {
+      "path": "/Game/JAWS/DeLorean/1985_delorean_dmc-12_time_machine_bttf/StaticMeshes/Object_124.Object_124",
+      "name": "Object_124",
+      "cls": "StaticMesh",
+      "origin": [
+        0.0,
+        -245.5,
+        91.3
+      ],
+      "ext": [
+        110.3,
+        25.3,
+        15.9
+      ]
+    },
+    {
+      "path": "/Game/JAWS/DeLorean/1985_delorean_dmc-12_time_machine_bttf/StaticMeshes/Object_127.Object_127",
+      "name": "Object_127",
+      "cls": "StaticMesh",
+      "origin": [
+        0.0,
+        274.7,
+        75.6
+      ],
+      "ext": [
+        10.3,
+        0.8,
+        2.1
+      ]
+    },
+    {
+      "path": "/Game/JAWS/DeLorean/1985_delorean_dmc-12_time_machine_bttf/StaticMeshes/Object_130.Object_130",
+      "name": "Object_130",
+      "cls": "StaticMesh",
+      "origin": [
+        54.5,
+        -58.7,
+        113.3
+      ],
+      "ext": [
+        7.5,
+        0.0,
+        1.6
+      ]
+    },
+    {
+      "path": "/Game/JAWS/DeLorean/1985_delorean_dmc-12_time_machine_bttf/StaticMeshes/Object_133.Object_133",
+      "name": "Object_133",
+      "cls": "StaticMesh",
+      "origin": [
+        -54.1,
+        -56.5,
+        113.3
+      ],
+      "ext": [
+        7.5,
+        0.0,
+        1.6
+      ]
+    },
+    {
+      "path": "/Game/JAWS/DeLorean/1985_delorean_dmc-12_time_machine_bttf/StaticMeshes/Object_136.Object_136",
+      "name": "Object_136",
+      "cls": "StaticMesh",
+      "origin": [
+        64.8,
+        -278.8,
+        70.5
+      ],
+      "ext": [
+        28.3,
+        0.1,
+        2.6
+      ]
+    },
+    {
+      "path": "/Game/JAWS/DeLorean/1985_delorean_dmc-12_time_machine_bttf/StaticMeshes/Object_139.Object_139",
+      "name": "Object_139",
+      "cls": "StaticMesh",
+      "origin": [
+        0.0,
+        -221.1,
+        127.5
+      ],
+      "ext": [
+        74.3,
+        75.1,
+        31.8
+      ]
+    },
+    {
+      "path": "/Game/JAWS/DeLorean/1985_delorean_dmc-12_time_machine_bttf/StaticMeshes/Object_14.Object_14",
+      "name": "Object_14",
+      "cls": "StaticMesh",
+      "origin": [
+        98.2,
+        150.2,
+        42.4
+      ],
+      "ext": [
+        9.5,
+        6.2,
+        15.5
+      ]
+    },
+    {
+      "path": "/Game/JAWS/DeLorean/1985_delorean_dmc-12_time_machine_bttf/StaticMeshes/Object_142.Object_142",
+      "name": "Object_142",
+      "cls": "StaticMesh",
+      "origin": [
+        0.0,
+        -0.8,
+        90.0
+      ],
+      "ext": [
+        117.8,
+        127.3,
+        59.6
+      ]
+    },
+    {
+      "path": "/Game/JAWS/DeLorean/1985_delorean_dmc-12_time_machine_bttf/StaticMeshes/Object_145.Object_145",
+      "name": "Object_145",
+      "cls": "StaticMesh",
+      "origin": [
+        0.0,
+        7.1,
+        94.1
+      ],
+      "ext": [
+        113.3,
+        279.4,
+        60.4
+      ]
+    },
+    {
+      "path": "/Game/JAWS/DeLorean/1985_delorean_dmc-12_time_machine_bttf/StaticMeshes/Object_19.Object_19",
+      "name": "Object_19",
+      "cls": "StaticMesh",
+      "origin": [
+        -98.2,
+        150.2,
+        42.4
+      ],
+      "ext": [
+        9.5,
+        6.2,
+        15.5
+      ]
+    },
+    {
+      "path": "/Game/JAWS/DeLorean/1985_delorean_dmc-12_time_machine_bttf/StaticMeshes/Object_24.Object_24",
+      "name": "Object_24",
+      "cls": "StaticMesh",
+      "origin": [
+        97.5,
+        -141.6,
+        45.3
+      ],
+      "ext": [
+        9.6,
+        5.5,
+        16.0
+      ]
+    },
+    {
+      "path": "/Game/JAWS/DeLorean/1985_delorean_dmc-12_time_machine_bttf/StaticMeshes/Object_29.Object_29",
+      "name": "Object_29",
+      "cls": "StaticMesh",
+      "origin": [
+        -97.5,
+        -141.6,
+        45.3
+      ],
+      "ext": [
+        9.6,
+        5.5,
+        16.0
+      ]
+    },
+    {
+      "path": "/Game/JAWS/DeLorean/1985_delorean_dmc-12_time_machine_bttf/StaticMeshes/Object_33.Object_33",
+      "name": "Object_33",
+      "cls": "StaticMesh",
+      "origin": [
+        100.8,
+        164.3,
+        39.0
+      ],
+      "ext": [
+        14.0,
+        39.0,
+        39.0
+      ]
+    },
+    {
+      "path": "/Game/JAWS/DeLorean/1985_delorean_dmc-12_time_machine_bttf/StaticMeshes/Object_37.Object_37",
+      "name": "Object_37",
+      "cls": "StaticMesh",
+      "origin": [
+        -100.8,
+        164.3,
+        39.0
+      ],
+      "ext": [
+        14.0,
+        39.0,
+        39.0
+      ]
+    },
+    {
+      "path": "/Game/JAWS/DeLorean/1985_delorean_dmc-12_time_machine_bttf/StaticMeshes/Object_41.Object_41",
+      "name": "Object_41",
+      "cls": "StaticMesh",
+      "origin": [
+        99.7,
+        -157.5,
+        43.7
+      ],
+      "ext": [
+        16.6,
+        43.8,
+        43.9
+      ]
+    },
+    {
+      "path": "/Game/JAWS/DeLorean/1985_delorean_dmc-12_time_machine_bttf/StaticMeshes/Object_45.Object_45",
+      "name": "Object_45",
+      "cls": "StaticMesh",
+      "origin": [
+        -99.7,
+        -157.5,
+        43.7
+      ],
+      "ext": [
+        16.6,
+        43.8,
+        43.9
+      ]
+    },
+    {
+      "path": "/Game/JAWS/DeLorean/1985_delorean_dmc-12_time_machine_bttf/StaticMeshes/Object_48.Object_48",
+      "name": "Object_48",
+      "cls": "StaticMesh",
+      "origin": [
+        0.0,
+        -4.1,
+        71.8
+      ],
+      "ext": [
+        90.7,
+        269.1,
+        36.9
+      ]
+    },
+    {
+      "path": "/Game/JAWS/DeLorean/1985_delorean_dmc-12_time_machine_bttf/StaticMeshes/Object_51.Object_51",
+      "name": "Object_51",
+      "cls": "StaticMesh",
+      "origin": [
+        0.0,
+        12.9,
+        87.6
+      ],
+      "ext": [
+        116.3,
+        248.3,
+        61.2
+      ]
+    },
+    {
+      "path": "/Game/JAWS/DeLorean/1985_delorean_dmc-12_time_machine_bttf/StaticMeshes/Object_54.Object_54",
+      "name": "Object_54",
+      "cls": "StaticMesh",
+      "origin": [
+        0.0,
+        0.3,
+        85.7
+      ],
+      "ext": [
+        130.6,
+        279.8,
+        64.2
+      ]
+    },
+    {
+      "path": "/Game/JAWS/DeLorean/1985_delorean_dmc-12_time_machine_bttf/StaticMeshes/Object_57.Object_57",
+      "name": "Object_57",
+      "cls": "StaticMesh",
+      "origin": [
+        -0.5,
+        4.1,
+        97.2
+      ],
+      "ext": [
+        120.0,
+        284.2,
+        72.2
+      ]
+    },
+    {
+      "path": "/Game/JAWS/DeLorean/1985_delorean_dmc-12_time_machine_bttf/StaticMeshes/Object_59.Object_59",
+      "name": "Object_59",
+      "cls": "StaticMesh",
+      "origin": [
+        0.0,
+        4.1,
+        97.6
+      ],
+      "ext": [
+        120.4,
+        284.2,
+        71.8
+      ]
+    },
+    {
+      "path": "/Game/JAWS/DeLorean/1985_delorean_dmc-12_time_machine_bttf/StaticMeshes/Object_62.Object_62",
+      "name": "Object_62",
+      "cls": "StaticMesh",
+      "origin": [
+        0.0,
+        -221.1,
+        127.5
+      ],
+      "ext": [
+        74.3,
+        75.1,
+        31.8
+      ]
+    },
+    {
+      "path": "/Game/JAWS/DeLorean/1985_delorean_dmc-12_time_machine_bttf/StaticMeshes/Object_65.Object_65",
+      "name": "Object_65",
+      "cls": "StaticMesh",
+      "origin": [
+        11.6,
+        -171.9,
+        120.9
+      ],
+      "ext": [
+        85.5,
+        71.2,
+        30.1
+      ]
+    },
+    {
+      "path": "/Game/JAWS/DeLorean/1985_delorean_dmc-12_time_machine_bttf/StaticMeshes/Object_68.Object_68",
+      "name": "Object_68",
+      "cls": "StaticMesh",
+      "origin": [
+        0.0,
+        249.2,
+        37.0
+      ],
+      "ext": [
+        62.7,
+        0.0,
+        5.8
+      ]
+    },
+    {
+      "path": "/Game/JAWS/DeLorean/1985_delorean_dmc-12_time_machine_bttf/StaticMeshes/Object_71.Object_71",
+      "name": "Object_71",
+      "cls": "StaticMesh",
+      "origin": [
+        0.0,
+        14.5,
+        94.7
+      ],
+      "ext": [
+        116.0,
+        272.7,
+        61.2
+      ]
+    },
+    {
+      "path": "/Game/JAWS/DeLorean/1985_delorean_dmc-12_time_machine_bttf/StaticMeshes/Object_74.Object_74",
+      "name": "Object_74",
+      "cls": "StaticMesh",
+      "origin": [
+        -0.1,
+        -57.2,
+        83.4
+      ],
+      "ext": [
+        10.9,
+        17.1,
+        9.5
+      ]
+    },
+    {
+      "path": "/Game/JAWS/DeLorean/1985_delorean_dmc-12_time_machine_bttf/StaticMeshes/Object_77.Object_77",
+      "name": "Object_77",
+      "cls": "StaticMesh",
+      "origin": [
+        0.0,
+        12.3,
+        27.6
+      ],
+      "ext": [
+        112.7,
+        51.2,
+        2.5
+      ]
+    },
+    {
+      "path": "/Game/JAWS/DeLorean/1985_delorean_dmc-12_time_machine_bttf/StaticMeshes/Object_80.Object_80",
+      "name": "Object_80",
+      "cls": "StaticMesh",
+      "origin": [
+        36.3,
+        -120.2,
+        95.5
+      ],
+      "ext": [
+        49.2,
+        59.1,
+        62.4
+      ]
+    },
+    {
+      "path": "/Game/JAWS/DeLorean/1985_delorean_dmc-12_time_machine_bttf/StaticMeshes/Object_83.Object_83",
+      "name": "Object_83",
+      "cls": "StaticMesh",
+      "origin": [
+        35.5,
+        -179.9,
+        121.3
+      ],
+      "ext": [
+        64.3,
+        53.8,
+        8.7
+      ]
+    },
+    {
+      "path": "/Game/JAWS/DeLorean/1985_delorean_dmc-12_time_machine_bttf/StaticMeshes/Object_86.Object_86",
+      "name": "Object_86",
+      "cls": "StaticMesh",
+      "origin": [
+        -78.5,
+        -173.3,
+        120.4
+      ],
+      "ext": [
+        4.8,
+        9.1,
+        6.5
+      ]
+    },
+    {
+      "path": "/Game/JAWS/DeLorean/1985_delorean_dmc-12_time_machine_bttf/StaticMeshes/Object_89.Object_89",
+      "name": "Object_89",
+      "cls": "StaticMesh",
+      "origin": [
+        0.0,
+        232.0,
+        52.8
+      ],
+      "ext": [
+        42.7,
+        6.2,
+        17.4
+      ]
+    },
+    {
+      "path": "/Game/JAWS/DeLorean/1985_delorean_dmc-12_time_machine_bttf/StaticMeshes/Object_92.Object_92",
+      "name": "Object_92",
+      "cls": "StaticMesh",
+      "origin": [
+        0.0,
+        7.1,
+        92.2
+      ],
+      "ext": [
+        117.2,
+        117.6,
+        57.6
+      ]
+    },
+    {
+      "path": "/Game/JAWS/DeLorean/1985_delorean_dmc-12_time_machine_bttf/StaticMeshes/Object_95.Object_95",
+      "name": "Object_95",
+      "cls": "StaticMesh",
+      "origin": [
+        0.0,
+        -0.8,
+        90.0
+      ],
+      "ext": [
+        117.8,
+        127.3,
+        59.6
+      ]
+    },
+    {
+      "path": "/Game/JAWS/DeLorean/1985_delorean_dmc-12_time_machine_bttf/StaticMeshes/Object_98.Object_98",
+      "name": "Object_98",
+      "cls": "StaticMesh",
+      "origin": [
+        0.0,
+        7.1,
+        94.1
+      ],
+      "ext": [
+        113.3,
+        279.4,
+        60.4
+      ]
+    }
+  ],
+  "Kara": [
+    {
+      "path": "/Game/JAWS/Kara/kara_-_detroit_become_human/SkeletalMeshes/Object_10.Object_10",
+      "name": "Object_10",
+      "cls": "SkeletalMesh",
+      "origin": [
+        0.0,
+        -0.0,
+        1.5
+      ],
+      "ext": [
+        0.1,
+        0.1,
+        0.2
+      ]
+    },
+    {
+      "path": "/Game/JAWS/Kara/kara_-_detroit_become_human/SkeletalMeshes/Object_11.Object_11",
+      "name": "Object_11",
+      "cls": "SkeletalMesh",
+      "origin": [
+        -0.0,
+        -0.0,
+        0.6
+      ],
+      "ext": [
+        0.2,
+        0.1,
+        0.4
+      ]
+    },
+    {
+      "path": "/Game/JAWS/Kara/kara_-_detroit_become_human/SkeletalMeshes/Object_12.Object_12",
+      "name": "Object_12",
+      "cls": "SkeletalMesh",
+      "origin": [
+        0.0,
+        -0.0,
+        1.1
+      ],
+      "ext": [
+        0.4,
+        0.1,
+        0.3
+      ]
+    },
+    {
+      "path": "/Game/JAWS/Kara/kara_-_detroit_become_human/SkeletalMeshes/Object_13.Object_13",
+      "name": "Object_13",
+      "cls": "SkeletalMesh",
+      "origin": [
+        0.0,
+        -0.0,
+        1.2
+      ],
+      "ext": [
+        0.4,
+        0.1,
+        0.2
+      ]
+    },
+    {
+      "path": "/Game/JAWS/Kara/kara_-_detroit_become_human/SkeletalMeshes/Object_14.Object_14",
+      "name": "Object_14",
+      "cls": "SkeletalMesh",
+      "origin": [
+        -0.0,
+        0.0,
+        0.2
+      ],
+      "ext": [
+        0.2,
+        0.1,
+        0.2
+      ]
+    },
+    {
+      "path": "/Game/JAWS/Kara/kara_-_detroit_become_human/SkeletalMeshes/Object_15.Object_15",
+      "name": "Object_15",
+      "cls": "SkeletalMesh",
+      "origin": [
+        -0.0,
+        0.0,
+        1.5
+      ],
+      "ext": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "path": "/Game/JAWS/Kara/kara_-_detroit_become_human/SkeletalMeshes/Object_16.Object_16",
+      "name": "Object_16",
+      "cls": "SkeletalMesh",
+      "origin": [
+        -0.1,
+        -0.0,
+        0.9
+      ],
+      "ext": [
+        0.3,
+        0.1,
+        0.2
+      ]
+    },
+    {
+      "path": "/Game/JAWS/Kara/kara_-_detroit_become_human/SkeletalMeshes/Object_17.Object_17",
+      "name": "Object_17",
+      "cls": "SkeletalMesh",
+      "origin": [
+        -0.0,
+        0.1,
+        1.6
+      ],
+      "ext": [
+        0.1,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "path": "/Game/JAWS/Kara/kara_-_detroit_become_human/SkeletalMeshes/Object_18.Object_18",
+      "name": "Object_18",
+      "cls": "SkeletalMesh",
+      "origin": [
+        -0.0,
+        0.1,
+        1.5
+      ],
+      "ext": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "path": "/Game/JAWS/Kara/kara_-_detroit_become_human/SkeletalMeshes/Object_19.Object_19",
+      "name": "Object_19",
+      "cls": "SkeletalMesh",
+      "origin": [
+        0.0,
+        -0.0,
+        1.5
+      ],
+      "ext": [
+        0.1,
+        0.1,
+        0.1
+      ]
+    },
+    {
+      "path": "/Game/JAWS/Kara/kara_-_detroit_become_human/SkeletalMeshes/Object_20.Object_20",
+      "name": "Object_20",
+      "cls": "SkeletalMesh",
+      "origin": [
+        -0.1,
+        0.0,
+        1.5
+      ],
+      "ext": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "path": "/Game/JAWS/Kara/kara_-_detroit_become_human/SkeletalMeshes/Object_7.Object_7",
+      "name": "Object_7",
+      "cls": "SkeletalMesh",
+      "origin": [
+        -0.0,
+        0.1,
+        1.2
+      ],
+      "ext": [
+        0.1,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "path": "/Game/JAWS/Kara/kara_-_detroit_become_human/SkeletalMeshes/Object_8.Object_8",
+      "name": "Object_8",
+      "cls": "SkeletalMesh",
+      "origin": [
+        -0.0,
+        0.1,
+        1.5
+      ],
+      "ext": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "path": "/Game/JAWS/Kara/kara_-_detroit_become_human/SkeletalMeshes/Object_9.Object_9",
+      "name": "Object_9",
+      "cls": "SkeletalMesh",
+      "origin": [
+        0.0,
+        0.1,
+        1.0
+      ],
+      "ext": [
+        0.5,
+        0.1,
+        0.1
+      ]
+    }
+  ],
+  "Plane": [
+    {
+      "path": "/Game/JAWS/Plane/green_energy_fuat_aydn__gani_baysal__1_/StaticMeshes/Object_10.Object_10",
+      "name": "Object_10",
+      "cls": "StaticMesh",
+      "origin": [
+        -15555.2,
+        6109.8,
+        -9828.9
+      ],
+      "ext": [
+        19751.8,
+        20945.8,
+        2819.3
+      ]
+    },
+    {
+      "path": "/Game/JAWS/Plane/green_energy_fuat_aydn__gani_baysal__1_/StaticMeshes/Object_11.Object_11",
+      "name": "Object_11",
+      "cls": "StaticMesh",
+      "origin": [
+        -13408.7,
+        -7616.6,
+        -9760.7
+      ],
+      "ext": [
+        15182.5,
+        6731.2,
+        1879.1
+      ]
+    },
+    {
+      "path": "/Game/JAWS/Plane/green_energy_fuat_aydn__gani_baysal__1_/StaticMeshes/Object_13.Object_13",
+      "name": "Object_13",
+      "cls": "StaticMesh",
+      "origin": [
+        -15449.8,
+        5988.1,
+        -9619.3
+      ],
+      "ext": [
+        19559.2,
+        20830.5,
+        3053.5
+      ]
+    },
+    {
+      "path": "/Game/JAWS/Plane/green_energy_fuat_aydn__gani_baysal__1_/StaticMeshes/Object_14.Object_14",
+      "name": "Object_14",
+      "cls": "StaticMesh",
+      "origin": [
+        -15516.0,
+        11057.5,
+        -10323.7
+      ],
+      "ext": [
+        19242.2,
+        15782.5,
+        1981.6
+      ]
+    },
+    {
+      "path": "/Game/JAWS/Plane/green_energy_fuat_aydn__gani_baysal__1_/StaticMeshes/Object_16.Object_16",
+      "name": "Object_16",
+      "cls": "StaticMesh",
+      "origin": [
+        -18865.7,
+        -531.4,
+        -9187.9
+      ],
+      "ext": [
+        16153.5,
+        13051.8,
+        2651.5
+      ]
+    },
+    {
+      "path": "/Game/JAWS/Plane/green_energy_fuat_aydn__gani_baysal__1_/StaticMeshes/Object_17.Object_17",
+      "name": "Object_17",
+      "cls": "StaticMesh",
+      "origin": [
+        -14460.0,
+        14580.2,
+        -11303.4
+      ],
+      "ext": [
+        18354.4,
+        12431.5,
+        1375.9
+      ]
+    },
+    {
+      "path": "/Game/JAWS/Plane/green_energy_fuat_aydn__gani_baysal__1_/StaticMeshes/Object_18.Object_18",
+      "name": "Object_18",
+      "cls": "StaticMesh",
+      "origin": [
+        -15288.9,
+        5980.3,
+        -11184.0
+      ],
+      "ext": [
+        19012.5,
+        9648.7,
+        1040.5
+      ]
+    },
+    {
+      "path": "/Game/JAWS/Plane/green_energy_fuat_aydn__gani_baysal__1_/StaticMeshes/Object_20.Object_20",
+      "name": "Object_20",
+      "cls": "StaticMesh",
+      "origin": [
+        -16751.6,
+        -1733.8,
+        -9198.2
+      ],
+      "ext": [
+        18371.7,
+        12251.0,
+        2603.6
+      ]
+    },
+    {
+      "path": "/Game/JAWS/Plane/green_energy_fuat_aydn__gani_baysal__1_/StaticMeshes/Object_21.Object_21",
+      "name": "Object_21",
+      "cls": "StaticMesh",
+      "origin": [
+        -14961.9,
+        12742.4,
+        -10876.3
+      ],
+      "ext": [
+        18885.7,
+        14229.4,
+        1902.7
+      ]
+    },
+    {
+      "path": "/Game/JAWS/Plane/green_energy_fuat_aydn__gani_baysal__1_/StaticMeshes/Object_22.Object_22",
+      "name": "Object_22",
+      "cls": "StaticMesh",
+      "origin": [
+        -15615.0,
+        6124.9,
+        -10006.7
+      ],
+      "ext": [
+        19300.4,
+        9639.2,
+        1309.3
+      ]
+    },
+    {
+      "path": "/Game/JAWS/Plane/green_energy_fuat_aydn__gani_baysal__1_/StaticMeshes/Object_24.Object_24",
+      "name": "Object_24",
+      "cls": "StaticMesh",
+      "origin": [
+        -16675.2,
+        -4710.1,
+        -9196.6
+      ],
+      "ext": [
+        18500.1,
+        9821.6,
+        2655.7
+      ]
+    },
+    {
+      "path": "/Game/JAWS/Plane/green_energy_fuat_aydn__gani_baysal__1_/StaticMeshes/Object_25.Object_25",
+      "name": "Object_25",
+      "cls": "StaticMesh",
+      "origin": [
+        -15536.8,
+        14037.6,
+        -10560.0
+      ],
+      "ext": [
+        19352.0,
+        12957.9,
+        2219.8
+      ]
+    },
+    {
+      "path": "/Game/JAWS/Plane/green_energy_fuat_aydn__gani_baysal__1_/StaticMeshes/Object_26.Object_26",
+      "name": "Object_26",
+      "cls": "StaticMesh",
+      "origin": [
+        -15410.1,
+        6468.5,
+        -10663.1
+      ],
+      "ext": [
+        19442.0,
+        9626.7,
+        1801.3
+      ]
+    },
+    {
+      "path": "/Game/JAWS/Plane/green_energy_fuat_aydn__gani_baysal__1_/StaticMeshes/Object_28.Object_28",
+      "name": "Object_28",
+      "cls": "StaticMesh",
+      "origin": [
+        -15765.1,
+        6884.2,
+        -9762.4
+      ],
+      "ext": [
+        19118.5,
+        20108.2,
+        2939.3
+      ]
+    },
+    {
+      "path": "/Game/JAWS/Plane/green_energy_fuat_aydn__gani_baysal__1_/StaticMeshes/Object_30.Object_30",
+      "name": "Object_30",
+      "cls": "StaticMesh",
+      "origin": [
+        -15448.7,
+        6614.2,
+        -9773.7
+      ],
+      "ext": [
+        19325.8,
+        20393.8,
+        2940.0
+      ]
+    },
+    {
+      "path": "/Game/JAWS/Plane/green_energy_fuat_aydn__gani_baysal__1_/StaticMeshes/Object_32.Object_32",
+      "name": "Object_32",
+      "cls": "StaticMesh",
+      "origin": [
+        -15423.0,
+        6023.5,
+        -9749.7
+      ],
+      "ext": [
+        19784.1,
+        20754.1,
+        3141.1
+      ]
+    },
+    {
+      "path": "/Game/JAWS/Plane/green_energy_fuat_aydn__gani_baysal__1_/StaticMeshes/Object_34.Object_34",
+      "name": "Object_34",
+      "cls": "StaticMesh",
+      "origin": [
+        -15303.8,
+        6397.1,
+        -9835.6
+      ],
+      "ext": [
+        19594.7,
+        20362.8,
+        3025.2
+      ]
+    },
+    {
+      "path": "/Game/JAWS/Plane/green_energy_fuat_aydn__gani_baysal__1_/StaticMeshes/Object_35.Object_35",
+      "name": "Object_35",
+      "cls": "StaticMesh",
+      "origin": [
+        -24144.2,
+        -4310.5,
+        -8677.5
+      ],
+      "ext": [
+        11159.1,
+        9222.1,
+        2101.9
+      ]
+    },
+    {
+      "path": "/Game/JAWS/Plane/green_energy_fuat_aydn__gani_baysal__1_/StaticMeshes/Object_37.Object_37",
+      "name": "Object_37",
+      "cls": "StaticMesh",
+      "origin": [
+        -15656.2,
+        7287.1,
+        -9614.5
+      ],
+      "ext": [
+        19031.4,
+        19427.9,
+        3107.1
+      ]
+    },
+    {
+      "path": "/Game/JAWS/Plane/green_energy_fuat_aydn__gani_baysal__1_/StaticMeshes/Object_39.Object_39",
+      "name": "Object_39",
+      "cls": "StaticMesh",
+      "origin": [
+        -15399.4,
+        6339.2,
+        -9630.9
+      ],
+      "ext": [
+        19713.4,
+        20426.9,
+        3123.6
+      ]
+    },
+    {
+      "path": "/Game/JAWS/Plane/green_energy_fuat_aydn__gani_baysal__1_/StaticMeshes/Object_4.Object_4",
+      "name": "Object_4",
+      "cls": "StaticMesh",
+      "origin": [
+        -15261.3,
+        6137.4,
+        -9629.3
+      ],
+      "ext": [
+        19597.1,
+        20919.8,
+        2951.7
+      ]
+    },
+    {
+      "path": "/Game/JAWS/Plane/green_energy_fuat_aydn__gani_baysal__1_/StaticMeshes/Object_5.Object_5",
+      "name": "Object_5",
+      "cls": "StaticMesh",
+      "origin": [
+        -24285.4,
+        -4126.5,
+        -8663.1
+      ],
+      "ext": [
+        10563.0,
+        9243.8,
+        2068.4
+      ]
+    },
+    {
+      "path": "/Game/JAWS/Plane/green_energy_fuat_aydn__gani_baysal__1_/StaticMeshes/Object_7.Object_7",
+      "name": "Object_7",
+      "cls": "StaticMesh",
+      "origin": [
+        -15520.4,
+        5994.5,
+        -9605.1
+      ],
+      "ext": [
+        19594.0,
+        20838.1,
+        3054.6
+      ]
+    },
+    {
+      "path": "/Game/JAWS/Plane/green_energy_fuat_aydn__gani_baysal__1_/StaticMeshes/Object_8.Object_8",
+      "name": "Object_8",
+      "cls": "StaticMesh",
+      "origin": [
+        -12386.2,
+        -7295.1,
+        -9944.8
+      ],
+      "ext": [
+        14584.0,
+        6924.9,
+        1867.8
+      ]
+    }
+  ]
+}

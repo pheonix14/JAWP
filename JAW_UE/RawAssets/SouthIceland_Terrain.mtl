@@ -1,0 +1,12 @@
+newmtl BlackSand
+Kd 0.08 0.085 0.10
+
+newmtl MossLava
+Kd 0.27 0.36 0.18
+
+newmtl BasaltRock
+Kd 0.16 0.17 0.21
+
+newmtl GlacierIce
+Kd 0.84 0.90 0.97
+

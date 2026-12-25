@@ -1,0 +1,12 @@
+{
+  "world_size_cm": 160000.0,
+  "height_scale_cm": 38000.0,
+  "sea_level_cm": 6308.0,
+  "spawn_xyz": [
+    9154.22885572139,
+    25074.626865671642,
+    8771.8623046875
+  ],
+  "terrain_grid": 202,
+  "terrain_tris": 80802
+}

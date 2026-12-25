@@ -1,0 +1,652 @@
+{
+  "kara_bones": [
+    "_rootJoint",
+    "mixamorig_Hips_01",
+    "mixamorig_Spine_02",
+    "mixamorig_Spine1_03",
+    "mixamorig_Spine2_04",
+    "mixamorig_Neck_05",
+    "mixamorig_Head_06",
+    "mixamorig_HeadTop_End_07",
+    "mixamorig_LeftShoulder_08",
+    "mixamorig_LeftArm_09",
+    "mixamorig_LeftForeArm_010",
+    "mixamorig_LeftHand_011",
+    "mixamorig_LeftHandThumb1_012",
+    "mixamorig_LeftHandThumb2_013",
+    "mixamorig_LeftHandThumb3_014",
+    "mixamorig_LeftHandThumb4_015",
+    "mixamorig_LeftHandIndex1_016",
+    "mixamorig_LeftHandIndex2_017",
+    "mixamorig_LeftHandIndex3_018",
+    "mixamorig_LeftHandIndex4_019",
+    "mixamorig_LeftHandMiddle1_020",
+    "mixamorig_LeftHandMiddle2_021",
+    "mixamorig_LeftHandMiddle3_022",
+    "mixamorig_LeftHandMiddle4_023",
+    "mixamorig_LeftHandRing1_024",
+    "mixamorig_LeftHandRing2_025",
+    "mixamorig_LeftHandRing3_026",
+    "mixamorig_LeftHandRing4_027",
+    "mixamorig_LeftHandPinky1_028",
+    "mixamorig_LeftHandPinky2_029",
+    "mixamorig_LeftHandPinky3_030",
+    "mixamorig_LeftHandPinky4_031",
+    "mixamorig_RightShoulder_032",
+    "mixamorig_RightArm_033",
+    "mixamorig_RightForeArm_034",
+    "mixamorig_RightHand_035",
+    "mixamorig_RightHandThumb1_036",
+    "mixamorig_RightHandThumb2_037",
+    "mixamorig_RightHandThumb3_038",
+    "mixamorig_RightHandThumb4_039",
+    "mixamorig_RightHandIndex1_040",
+    "mixamorig_RightHandIndex2_041",
+    "mixamorig_RightHandIndex3_042",
+    "mixamorig_RightHandIndex4_043",
+    "mixamorig_RightHandMiddle1_044",
+    "mixamorig_RightHandMiddle2_045",
+    "mixamorig_RightHandMiddle3_046",
+    "mixamorig_RightHandMiddle4_047",
+    "mixamorig_RightHandRing1_048",
+    "mixamorig_RightHandRing2_049",
+    "mixamorig_RightHandRing3_050",
+    "mixamorig_RightHandRing4_051",
+    "mixamorig_RightHandPinky1_052",
+    "mixamorig_RightHandPinky2_053",
+    "mixamorig_RightHandPinky3_054",
+    "mixamorig_RightHandPinky4_055",
+    "mixamorig_LeftUpLeg_056",
+    "mixamorig_LeftLeg_057",
+    "mixamorig_LeftFoot_058",
+    "mixamorig_LeftToeBase_059",
+    "mixamorig_LeftToe_End_060",
+    "mixamorig_RightUpLeg_00",
+    "mixamorig_RightLeg_061",
+    "mixamorig_RightFoot_062",
+    "mixamorig_RightToeBase_063",
+    "mixamorig_RightToe_End_064"
+  ],
+  "kara_meshes": [
+    "Object_10",
+    "Object_11",
+    "Object_12",
+    "Object_13",
+    "Object_14",
+    "Object_15",
+    "Object_16",
+    "Object_17",
+    "Object_18",
+    "Object_19",
+    "Object_20",
+    "Object_7",
+    "Object_8",
+    "Object_9"
+  ],
+  "delorean_meshes": [
+    {
+      "name": "Object_101",
+      "origin": [
+        0.0,
+        1.1,
+        82.0
+      ],
+      "ext": [
+        107.1,
+        278.3,
+        37.0
+      ]
+    },
+    {
+      "name": "Object_103",
+      "origin": [
+        0.0,
+        -1.5,
+        93.7
+      ],
+      "ext": [
+        119.0,
+        252.1,
+        56.5
+      ]
+    },
+    {
+      "name": "Object_106",
+      "origin": [
+        92.0,
+        -80.5,
+        74.3
+      ],
+      "ext": [
+        7.4,
+        23.5,
+        40.5
+      ]
+    },
+    {
+      "name": "Object_109",
+      "origin": [
+        0.0,
+        -271.1,
+        97.9
+      ],
+      "ext": [
+        20.2,
+        2.4,
+        9.8
+      ]
+    },
+    {
+      "name": "Object_112",
+      "origin": [
+        4.5,
+        -5.6,
+        86.7
+      ],
+      "ext": [
+        107.6,
+        103.8,
+        54.3
+      ]
+    },
+    {
+      "name": "Object_115",
+      "origin": [
+        0.0,
+        6.4,
+        121.4
+      ],
+      "ext": [
+        107.9,
+        89.7,
+        20.3
+      ]
+    },
+    {
+      "name": "Object_118",
+      "origin": [
+        0.0,
+        6.5,
+        121.8
+      ],
+      "ext": [
+        108.5,
+        89.9,
+        20.4
+      ]
+    },
+    {
+      "name": "Object_120",
+      "origin": [
+        0.0,
+        -1.2,
+        80.7
+      ],
+      "ext": [
+        111.2,
+        271.3,
+        39.3
+      ]
+    },
+    {
+      "name": "Object_122",
+      "origin": [
+        0.0,
+        -268.7,
+        97.9
+      ],
+      "ext": [
+        77.4,
+        3.5,
+        9.3
+      ]
+    },
+    {
+      "name": "Object_124",
+      "origin": [
+        0.0,
+        -245.5,
+        91.3
+      ],
+      "ext": [
+        110.3,
+        25.3,
+        15.9
+      ]
+    },
+    {
+      "name": "Object_127",
+      "origin": [
+        0.0,
+        274.7,
+        75.6
+      ],
+      "ext": [
+        10.3,
+        0.8,
+        2.1
+      ]
+    },
+    {
+      "name": "Object_130",
+      "origin": [
+        54.5,
+        -58.7,
+        113.3
+      ],
+      "ext": [
+        7.5,
+        0.0,
+        1.6
+      ]
+    },
+    {
+      "name": "Object_133",
+      "origin": [
+        -54.1,
+        -56.5,
+        113.3
+      ],
+      "ext": [
+        7.5,
+        0.0,
+        1.6
+      ]
+    },
+    {
+      "name": "Object_136",
+      "origin": [
+        64.8,
+        -278.8,
+        70.5
+      ],
+      "ext": [
+        28.3,
+        0.1,
+        2.6
+      ]
+    },
+    {
+      "name": "Object_139",
+      "origin": [
+        0.0,
+        -221.1,
+        127.5
+      ],
+      "ext": [
+        74.3,
+        75.1,
+        31.8
+      ]
+    },
+    {
+      "name": "Object_14",
+      "origin": [
+        98.2,
+        150.2,
+        42.4
+      ],
+      "ext": [
+        9.5,
+        6.2,
+        15.5
+      ]
+    },
+    {
+      "name": "Object_142",
+      "origin": [
+        0.0,
+        -0.8,
+        90.0
+      ],
+      "ext": [
+        117.8,
+        127.3,
+        59.6
+      ]
+    },
+    {
+      "name": "Object_145",
+      "origin": [
+        0.0,
+        7.1,
+        94.1
+      ],
+      "ext": [
+        113.3,
+        279.4,
+        60.4
+      ]
+    },
+    {
+      "name": "Object_19",
+      "origin": [
+        -98.2,
+        150.2,
+        42.4
+      ],
+      "ext": [
+        9.5,
+        6.2,
+        15.5
+      ]
+    },
+    {
+      "name": "Object_24",
+      "origin": [
+        97.5,
+        -141.6,
+        45.3
+      ],
+      "ext": [
+        9.6,
+        5.5,
+        16.0
+      ]
+    },
+    {
+      "name": "Object_29",
+      "origin": [
+        -97.5,
+        -141.6,
+        45.3
+      ],
+      "ext": [
+        9.6,
+        5.5,
+        16.0
+      ]
+    },
+    {
+      "name": "Object_33",
+      "origin": [
+        100.8,
+        164.3,
+        39.0
+      ],
+      "ext": [
+        14.0,
+        39.0,
+        39.0
+      ]
+    },
+    {
+      "name": "Object_37",
+      "origin": [
+        -100.8,
+        164.3,
+        39.0
+      ],
+      "ext": [
+        14.0,
+        39.0,
+        39.0
+      ]
+    },
+    {
+      "name": "Object_41",
+      "origin": [
+        99.7,
+        -157.5,
+        43.7
+      ],
+      "ext": [
+        16.6,
+        43.8,
+        43.9
+      ]
+    },
+    {
+      "name": "Object_45",
+      "origin": [
+        -99.7,
+        -157.5,
+        43.7
+      ],
+      "ext": [
+        16.6,
+        43.8,
+        43.9
+      ]
+    },
+    {
+      "name": "Object_48",
+      "origin": [
+        0.0,
+        -4.1,
+        71.8
+      ],
+      "ext": [
+        90.7,
+        269.1,
+        36.9
+      ]
+    },
+    {
+      "name": "Object_51",
+      "origin": [
+        0.0,
+        12.9,
+        87.6
+      ],
+      "ext": [
+        116.3,
+        248.3,
+        61.2
+      ]
+    },
+    {
+      "name": "Object_54",
+      "origin": [
+        0.0,
+        0.3,
+        85.7
+      ],
+      "ext": [
+        130.6,
+        279.8,
+        64.2
+      ]
+    },
+    {
+      "name": "Object_57",
+      "origin": [
+        -0.5,
+        4.1,
+        97.2
+      ],
+      "ext": [
+        120.0,
+        284.2,
+        72.2
+      ]
+    },
+    {
+      "name": "Object_59",
+      "origin": [
+        0.0,
+        4.1,
+        97.6
+      ],
+      "ext": [
+        120.4,
+        284.2,
+        71.8
+      ]
+    },
+    {
+      "name": "Object_62",
+      "origin": [
+        0.0,
+        -221.1,
+        127.5
+      ],
+      "ext": [
+        74.3,
+        75.1,
+        31.8
+      ]
+    },
+    {
+      "name": "Object_65",
+      "origin": [
+        11.6,
+        -171.9,
+        120.9
+      ],
+      "ext": [
+        85.5,
+        71.2,
+        30.1
+      ]
+    },
+    {
+      "name": "Object_68",
+      "origin": [
+        0.0,
+        249.2,
+        37.0
+      ],
+      "ext": [
+        62.7,
+        0.0,
+        5.8
+      ]
+    },
+    {
+      "name": "Object_71",
+      "origin": [
+        0.0,
+        14.5,
+        94.7
+      ],
+      "ext": [
+        116.0,
+        272.7,
+        61.2
+      ]
+    },
+    {
+      "name": "Object_74",
+      "origin": [
+        -0.1,
+        -57.2,
+        83.4
+      ],
+      "ext": [
+        10.9,
+        17.1,
+        9.5
+      ]
+    },
+    {
+      "name": "Object_77",
+      "origin": [
+        0.0,
+        12.3,
+        27.6
+      ],
+      "ext": [
+        112.7,
+        51.2,
+        2.5
+      ]
+    },
+    {
+      "name": "Object_80",
+      "origin": [
+        36.3,
+        -120.2,
+        95.5
+      ],
+      "ext": [
+        49.2,
+        59.1,
+        62.4
+      ]
+    },
+    {
+      "name": "Object_83",
+      "origin": [
+        35.5,
+        -179.9,
+        121.3
+      ],
+      "ext": [
+        64.3,
+        53.8,
+        8.7
+      ]
+    },
+    {
+      "name": "Object_86",
+      "origin": [
+        -78.5,
+        -173.3,
+        120.4
+      ],
+      "ext": [
+        4.8,
+        9.1,
+        6.5
+      ]
+    },
+    {
+      "name": "Object_89",
+      "origin": [
+        0.0,
+        232.0,
+        52.8
+      ],
+      "ext": [
+        42.7,
+        6.2,
+        17.4
+      ]
+    },
+    {
+      "name": "Object_92",
+      "origin": [
+        0.0,
+        7.1,
+        92.2
+      ],
+      "ext": [
+        117.2,
+        117.6,
+        57.6
+      ]
+    },
+    {
+      "name": "Object_95",
+      "origin": [
+        0.0,
+        -0.8,
+        90.0
+      ],
+      "ext": [
+        117.8,
+        127.3,
+        59.6
+      ]
+    },
+    {
+      "name": "Object_98",
+      "origin": [
+        0.0,
+        7.1,
+        94.1
+      ],
+      "ext": [
+        113.3,
+        279.4,
+        60.4
+      ]
+    }
+  ],
+  "has_subobj_subsys": true,
+  "kara_anims": [
+    "/Game/JAWS/Kara/kara_-_detroit_become_human/SkeletalMeshes/Kara_Anim.Kara_Anim"
+  ],
+  "kara_skeleton": "/Game/JAWS/Kara/kara_-_detroit_become_human/SkeletalMeshes/Object_7_Skeleton.Object_7_Skeleton"
+}

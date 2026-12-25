@@ -1,0 +1,19 @@
+newmtl Skin
+Kd 0.94 0.80 0.72
+Ks 0.14 0.14 0.14
+Ns 20
+
+newmtl Hair
+Kd 0.07 0.07 0.09
+Ks 0.25 0.25 0.28
+Ns 28
+
+newmtl Jeans
+Kd 0.23 0.26 0.29
+Ks 0.06 0.06 0.06
+Ns 10
+
+newmtl JeansBand
+Kd 0.18 0.21 0.24
+Ks 0.08 0.08 0.08
+Ns 12
