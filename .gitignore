@@ -1,0 +1,51 @@
+# Separate Git repositories / large raw archives
+JAWcore/
+grape-of-apple/
+jawssources/
+
+# Unreal Engine 5.8 generated & cache folders
+*/Intermediate/
+*/DerivedDataCache/
+*/Saved/
+*/Binaries/
+*/Build/
+*.sln
+*.vsconfig
+.vs/
+
+# Android NDK toolchain & local build outputs (binaries attached in GitHub Releases)
+JAW_phone/toolchains/
+JAW_phone/*/build/
+JAW_phone/*/build_public/
+*.apk
+*.ap_
+*.dex
+*.class
+*.so
+*.keystore
+
+# Compiled native Windows binaries (attached in GitHub Releases)
+JAWS_server/*.exe
+*.exe
+*.dll
+*.lib
+*.exp
+*.obj
+*.pdb
+*.ilk
+
+# Python & test caches
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Local runtime state, release staging, and secrets
+oregion2/data/
+_release_tmp/
+.env
+.env.*
+!.env.example
+*.log
+Thumbs.db
+.DS_Store
